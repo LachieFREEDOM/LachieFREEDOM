@@ -1,9 +1,18 @@
 # Lachie James
 
-I do research at CyberFreedom and file bug reports for the open-source tools I use.
+I do research at [CyberFreedom](https://cyberfreedom.org), which is a private, not-for-profit members’ association. I do my commercial work through LJMe.sh.
 
-- OpenClaw — I reported that Claude CLI models showed as unavailable after a gateway restart. [OpenClaw #158922](https://github.com/openclaw/openclaw/issues/158922)
-- Hindsight — I reported inline citations that pointed to missing memory records. [Hindsight #5166](https://github.com/hindsightai/hindsight/issues/5166)
-- BTCPay Server plugins — I reported payment failures in the Breez Lightning plugin. [BTCPayServerPlugins #64](https://github.com/Kukks/BTCPayServerPlugins/issues/64)
+I build with AI agents and coding tools every day, mainly Grok Bot, Hermes Agent, OpenClaw, Claude Code, Codex/ChatGPT, and OpenCode.
 
-@LachieFREEDOM · CyberFreedom.org
+## switchboard
+
+I built [switchboard](https://github.com/LachieFREEDOM/switchboard), an MIT-licensed job router for AI agents. It queues tasks, routes them to a subscription CLI such as Codex, Claude Code, or OpenCode, and tries the next backend if the first fails or runs out of capacity. Agents can submit a task and come back later for a checked result.
+
+## Open-source contributions
+
+- **CodexBar.** I [tested the merged fix for Venice web usage](https://github.com/steipete/CodexBar/pull/4019#issuecomment-5846271606) with both fresh and expired sessions. I also [reported the original sign-in regression](https://github.com/steipete/CodexBar/issues/3940) after Venice switched to Clerk.
+- **OpenClaw.** I [supplied a timed trace](https://github.com/openclaw/openclaw/issues/158070#issuecomment-5853144410) for a queued-agent failure that was [fixed in #177296](https://github.com/openclaw/openclaw/pull/177296). I also reported [Claude CLI models showing as unavailable after a gateway restart](https://github.com/openclaw/openclaw/issues/158922) and [valid npm plugin installs being flagged as invalid](https://github.com/openclaw/openclaw/issues/175429).
+- **Hindsight.** I reported [citations pointing to missing memory records](https://github.com/hindsightai/hindsight/issues/5166), [a partial refresh that silently kept stale text](https://github.com/hindsightai/hindsight/issues/4829), and [automatic memory retention stopping after OpenClaw reloaded its plugin registry](https://github.com/hindsightai/hindsight/issues/4828).
+- **BTCPay Server and Greenlight.** I reported the same Breez Lightning plugin failure to [BTCPay Server Plugins](https://github.com/Kukks/BTCPayServerPlugins/issues/64) and [Greenlight](https://github.com/Blockstream/greenlight/issues/513).
+
+@LachieFREEDOM · [CyberFreedom.org](https://cyberfreedom.org) · [LJMe.sh](https://ljme.sh)
