@@ -10,7 +10,7 @@ I built [switchboard](https://github.com/LachieFREEDOM/switchboard), an MIT-lice
 
 ## The rest of the stack
 
-Switchboard is one of the small open tools I run my own Grok Bot agent fleet on (author-reported; the fleet itself is private and not in these repos). All are MIT-licensed, plain Python and need no AI to run:
+Switchboard is one of the small open tools I run my own Grok Bot agent fleet on (author-reported; the fleet itself is private and not in these repos). All are MIT-licensed and need no AI to run:
 
 - [contracts](https://github.com/LachieFREEDOM/contracts): three checkable rules for an agent fleet. A job isn't done without a status line, a fixed bug that comes back reopens its lesson, and every promise has an owner and a due time.
 - [pulse](https://github.com/LachieFREEDOM/pulse): a heartbeat for scheduled work. It flags jobs and promises that have no successful receipt in their window.
