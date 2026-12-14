@@ -15,6 +15,7 @@ Switchboard is one of four small open tools I run my own Grok Bot agent fleet on
 - [contracts](https://github.com/LachieFREEDOM/contracts): three checkable rules for an agent fleet. A job isn't done without a status line, a fixed bug that comes back reopens its lesson, and every promise has an owner and a due time.
 - [pulse](https://github.com/LachieFREEDOM/pulse): a heartbeat for scheduled work. It flags jobs and promises that have no successful receipt in their window.
 - [capacity-governor](https://github.com/LachieFREEDOM/capacity-governor): paces background jobs against a weekly usage quota so a subscription is used up evenly instead of burning out early or expiring unused.
+- [sprint](https://github.com/LachieFREEDOM/sprint): say "sprint 2h" and walk away; a zero-AI planner spends the AI capacity that expires first on verified, reversible work, with hard limits in code, and hands you one briefing.
 - Freeway, inside switchboard: sends safe, public-text jobs to free models first, with automatic fallback to a paid subscription. Private work never takes the free lane.
 
 ## Open-source contributions
